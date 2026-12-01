@@ -47,7 +47,7 @@ async function readXlsxWorkbook(
 ): Promise<Array<{ sheet: string; data: CellValue[][] }>> {
   const module = await import("read-excel-file/browser");
   const sheets = await module.default(file);
-  return sheets as unknown as Array<{ sheet: string; data: CellValue[][] }>;
+  return sheets;
 }
 
 function inspectMatrix(
