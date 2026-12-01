@@ -4,7 +4,7 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-5b5cff.svg)](LICENSE)
 [![Live tool](https://img.shields.io/badge/live-hicelltek.com-ea3cad.svg)](https://hicelltek.com/tools/nr-prb-interference-visualizer/)
 
-A free, vendor-neutral 5G NR PRB interference visualizer for RAN engineers. Import structured CSV or XLSX counters, map the columns, and inspect a full-bandwidth heatmap, per-PRB statistics, multi-cell comparisons, and exportable summaries.
+A free, vendor-neutral 5G NR and 4G LTE PRB interference visualizer for RAN engineers. Import structured CSV or XLSX counters across dynamic grids from 25 to 273 PRBs (LTE 5/10/15/20 MHz and 5G NR FR1/FR2), map the columns, and inspect a full-bandwidth heatmap, per-PRB statistics, multi-cell comparisons, and exportable summaries.
 
 The complete PRB range fits the available width by default, including 273 PRBs. Every value remains available for exact hover inspection. Zoom, pan, and **Fit full bandwidth** controls support closer analysis without making horizontal scrolling the default.
 
