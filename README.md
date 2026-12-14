@@ -142,3 +142,14 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CODE_O
 ## License
 
 MIT License. Copyright 2026 tsebai.
+
+---
+<!-- TAKWA_ECOSYSTEM_BACKLINKS_V2 -->
+## Complete 3GPP, Wireshark & Multi-Vendor RAN Engineering Ecosystem
+
+- **Online 3GPP Decoders & Telecom APIs ([hicelltek.com](https://hicelltek.com/en/))**:
+  - [Free Online 3GPP Rel-19 RRC & NAS Decoder](https://hicelltek.com/en/decoder/) · [UE Capability Decoder](https://hicelltek.com/en/ue-capability-decoder/) · [TAC & 2G/3G Sunset Readiness Lookup](https://hicelltek.com/en/tac-lookup/) · [Spectrum Allocations Lookup](https://hicelltek.com/en/spectrum-lookup/) · [5G NR PRB Interference Visualizer](https://hicelltek.com/tools/nr-prb-interference-visualizer/)
+- **Mobile 2G-5G Field Diagnostics**:
+  - [HiCellTek: 5G Signal & Layer 3 on Google Play](https://play.google.com/store/apps/details?id=com.hicelltek.monitor) (Universal Non-Root Mode + Multi-Chipset Expert Root Mode) · [HiCellTek Pro Field, 6-UE Bluetooth 3x2 Controller & HiCellTek Analyzer](https://hicelltek.com/en/pricing/)
+- **10 Free Browser 3GPP Simulators & 29 Multi-Vendor RAN Audit Toolkits ([takwasebai.com](https://takwasebai.com/en/))**:
+  - [5G Massive MIMO 64T64R & 65ms MAC BFR Calculator](https://takwasebai.com/en/calculators/5g-massive-mimo-beamforming-csi-rs-bfr-calculator/) · [Ericsson / Nokia / Huawei Event A3 Scaling Converter](https://takwasebai.com/en/ericsson-nokia-huawei-event-a3-offset-scaling/) · [All-Access 3GPP & Multi-Vendor RAN Engineering Library](https://takwasebai.com/en/pricing/) · [France 5G NR & 2G Sunset ANFR Observatory](https://github.com/tsebai/france-5g-anfr-observatory)
